@@ -1,0 +1,617 @@
+[
+ {
+  "crop": null,
+  "range": null,
+  "file": "I12.jpg",
+  "code": "I12",
+  "slot": "Commun",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia Communicator 9000 Opened 01",
+  "author": "textlad",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_Communicator_9000_Opened_01.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nokia_Communicator_9000_Opened_01.jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC BY 2.0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Attribution 2.0"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "date": "2013-11-19 17:27:56",
+  "date_field": "DateTimeOriginal",
+  "width": 2430,
+  "height": 1620,
+  "bytes": 1165158,
+  "sha256": "9b8431f5ea0b80b6860ab2cbe9a39fb51ca788cb8a25765d45bfdd4e5c295aa1",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T13:02:06+00:00",
+  "credit": "\"Nokia Communicator 9000 Opened 01\" by textlad, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia_Communicator_9000_Opened_01.jpg"
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "C13.jpg",
+  "code": "C13",
+  "slot": "5110",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia-5125-Cobalt-Front-Upright",
+  "author": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia-5125-Cobalt-Front-Upright.jpg",
+  "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nokia-5125-Cobalt-Front-Upright.jpg/330px-Nokia-5125-Cobalt-Front-Upright.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "basis": "PD-self",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "Public domain"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Public domain"
+   }
+  ],
+  "date": "2017-04-16",
+  "date_field": "DateTimeOriginal",
+  "width": 202,
+  "height": 360,
+  "bytes": 13425,
+  "sha256": "66d8197e78a974b673f44d0455f1201f31ab9475ea2158a78ee6537cb0e041b6",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T11:51:46+00:00",
+  "small_copy": true,
+  "original": {
+   "media": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nokia-5125-Cobalt-Front-Upright.jpg",
+   "width": 2800,
+   "height": 5000,
+   "bytes": 4131033
+  },
+  "note": "The small copy, 202 x 360, from the picture search. Wikimedia answered \"too many requests\" for the original. The original is 2800 x 5000.",
+  "credit": "\"Nokia-5125-Cobalt-Front-Upright\" by Evan-Amos, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia-5125-Cobalt-Front-Upright.jpg",
+  "allow_low_res": true,
+  "low_res_why": "A phone on the wall, one of nine: at most 758 px tall at 1080 x 1920 from its 311, so 2.4 times enlarged. The original wasn't served."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "B2.jpg",
+  "code": "B2",
+  "slot": "3210",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia 3210 3",
+  "author": "Michael Brandtner",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_3210_3.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Nokia_3210_3.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "basis": "PD-self",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "Public domain"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Public domain"
+   }
+  ],
+  "date": "2008-07-10",
+  "date_field": "DateTimeOriginal",
+  "width": 1230,
+  "height": 3024,
+  "bytes": 927158,
+  "sha256": "d914edf37e4d316d4291dce79cdeb111ff9ae7888ad059cd84f7fa2f4c8f42da",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T13:16:45+00:00",
+  "credit": "\"Nokia 3210 3\" by Michael Brandtner, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia_3210_3.jpg"
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "A1.jpg",
+  "code": "A1",
+  "slot": "3310",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia 3310 blue",
+  "author": "Michael Brandtner",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nokia_3310_blue.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "basis": "PD-self",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "Public domain"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Public domain"
+   }
+  ],
+  "date": "2008-06-11",
+  "date_field": "DateTimeOriginal",
+  "width": 1283,
+  "height": 3037,
+  "bytes": 552143,
+  "sha256": "86d8da633e1d1fa340a45c4ac88f48b10af7ebc0e610afcb9181f9649d059f83",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T13:15:39+00:00",
+  "credit": "\"Nokia 3310 blue\" by Michael Brandtner, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg"
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "G123.jpg",
+  "code": "G123",
+  "slot": "6110",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia 6310 (Type NPE-4)",
+  "author": "StultuS",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_6310_(Type_NPE-4).jpg",
+  "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nokia_6310_%28Type_NPE-4%29.jpg/330px-Nokia_6310_%28Type_NPE-4%29.jpg",
+  "licence": "CC BY 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC BY 3.0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Attribution 3.0"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "date": "18 March 2019 (according to Exif data)",
+  "date_field": "DateTimeOriginal",
+  "width": 202,
+  "height": 360,
+  "bytes": 15895,
+  "sha256": "3b1512654d5dc6f43660e90992a1eb543a62994f1a3783be82b78058261a5847",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T11:57:58+00:00",
+  "small_copy": true,
+  "original": {
+   "media": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nokia_6310_%28Type_NPE-4%29.jpg",
+   "width": 2160,
+   "height": 3840,
+   "bytes": 2700513
+  },
+  "note": "The small copy, 202 x 360, from the picture search. The original was not asked for, as Wikimedia had asked for a pause. The original is 2160 x 3840.",
+  "credit": "\"Nokia 6310 (Type NPE-4)\" by StultuS, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia_6310_(Type_NPE-4).jpg",
+  "allow_low_res": true,
+  "low_res_why": "A phone on the wall, one of nine: at most 637 px tall at 1080 x 1920 from its 291, so 2.2 times enlarged. The original wasn't asked for."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "H36.jpg",
+  "code": "H36",
+  "slot": "NGage",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia-NGage-Front-Flat",
+  "author": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia-NGage-Front-Flat.jpg",
+  "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Nokia-NGage-Front-Flat.jpg/330px-Nokia-NGage-Front-Flat.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "basis": "PD-self",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "Public domain"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Public domain"
+   }
+  ],
+  "date": "2014-06-30",
+  "date_field": "DateTimeOriginal",
+  "width": 330,
+  "height": 175,
+  "bytes": 21194,
+  "sha256": "f3b2df94e6d5abcf3cd63d4ad2d8897b51107a37ac93ccf317feec85cbc2823d",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T12:00:15+00:00",
+  "small_copy": true,
+  "original": {
+   "media": "https://upload.wikimedia.org/wikipedia/commons/5/57/Nokia-NGage-Front-Flat.jpg",
+   "width": 5430,
+   "height": 2880,
+   "bytes": 11529373
+  },
+  "note": "The small copy, 330 x 175, from the picture search. The original was not asked for, as Wikimedia had asked for a pause. The original is 5430 x 2880.",
+  "credit": "\"Nokia-NGage-Front-Flat\" by Evan-Amos, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia-NGage-Front-Flat.jpg",
+  "allow_low_res": true,
+  "low_res_why": "A phone on the wall, one of nine: at most 382 px tall at 1080 x 1920 from its 173, so 2.2 times enlarged. The original wasn't asked for."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "D2.jpg",
+  "code": "D2",
+  "slot": "1100",
+  "archive": "Wikimedia Commons",
+  "title": "Nadal działajaca Nokia 1100 (2018 rok) Zakupiona w 2005 roku. Obecnie obsługuje polską sieć Play",
+  "author": "Warszawska róg Szerokiej w Tomaszowie Mazowieckim, w województwie łódzkim",
+  "page": "https://commons.wikimedia.org/wiki/File:Nadal_dzia%C5%82ajaca_Nokia_1100_(2018_rok)_Zakupiona_w_2005_roku._Obecnie_obs%C5%82uguje_polsk%C4%85_sie%C4%87_Play.jpg",
+  "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nadal_dzia%C5%82ajaca_Nokia_1100_%282018_rok%29_Zakupiona_w_2005_roku._Obecnie_obs%C5%82uguje_polsk%C4%85_sie%C4%87_Play.jpg/330px-Nadal_dzia%C5%82ajaca_Nokia_1100_%282018_rok%29_Zakupiona_w_2005_roku._Obecnie_obs%C5%82uguje_polsk%C4%85_sie%C4%87_Play.jpg",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Zero, Public Domain Dedication"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "date": "2018-05-09 13:35:57",
+  "date_field": "DateTimeOriginal",
+  "width": 202,
+  "height": 360,
+  "bytes": 20382,
+  "sha256": "d5d05c291257e175bbb1a60c3b9fc0ef9aca4951b9b501b60ee26225d79d218b",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T11:52:59+00:00",
+  "small_copy": true,
+  "original": {
+   "media": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nadal_dzia%C5%82ajaca_Nokia_1100_%282018_rok%29_Zakupiona_w_2005_roku._Obecnie_obs%C5%82uguje_polsk%C4%85_sie%C4%87_Play.jpg",
+   "width": 1440,
+   "height": 2560,
+   "bytes": 1059614
+  },
+  "note": "The small copy, 202 x 360, from the picture search. Wikimedia answered \"too many requests\" for the original. The original is 1440 x 2560.",
+  "credit": "\"Nadal działajaca Nokia 1100 (2018 rok) Zakupiona w 2005 roku. Obecnie obsługuje polską sieć Play\" by Warszawska róg Szerokiej w Tomaszowie Mazowieckim, w województwie łódzkim, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nadal_dzia%C5%82ajaca_Nokia_1100_(2018_rok)_Zakupiona_w_2005_roku._Obecnie_obs%C5%82uguje_polsk%C4%85_sie%C4%87_Play.jpg",
+  "allow_low_res": true,
+  "low_res_why": "A phone on the wall, one of nine: at most 1085 px tall at 1080 x 1920 from its 284, so 3.8 times enlarged. The original wasn't served."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "K78.jpg",
+  "code": "K78",
+  "slot": "Other",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia 6600 front side back",
+  "author": "Drummyfish",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_6600_front_side_back.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Nokia_6600_front_side_back.jpg",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Zero, Public Domain Dedication"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "date": "2019-03-09",
+  "date_field": "DateTimeOriginal",
+  "width": 2030,
+  "height": 1398,
+  "bytes": 786423,
+  "sha256": "a2581682f485d598e1519b2847b8d50bade4ebc39ca125e49260d945ec529754",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T13:18:24+00:00",
+  "credit": "\"Nokia 6600 front side back\" by Drummyfish, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia_6600_front_side_back.jpg",
+  "note": "Three views of one phone. The film uses the front view only."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "J2.jpg",
+  "code": "J2",
+  "slot": "N95",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia-N73",
+  "author": "Paul3vanz",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia-N73.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Nokia-N73.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "basis": "PD-self",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "Public domain"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Public domain"
+   }
+  ],
+  "date": "2007-01-17",
+  "date_field": "DateTimeOriginal",
+  "width": 2136,
+  "height": 2848,
+  "bytes": 714771,
+  "sha256": "9a3a84850ab4219d356299497463d1afc3effb3ed04cbad14dbe1c93bf600d69",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T13:19:27+00:00",
+  "credit": "\"Nokia-N73\" by Paul3vanz, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia-N73.jpg",
+  "note": "Moved to Commons from English Wikipedia by another user. The page there where the author gave it away was not seen."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "Q3.jpg",
+  "code": "Q3",
+  "slot": "Jobs",
+  "archive": "Wikimedia Commons",
+  "title": "Steve Jobs (352583119)",
+  "author": "JD Lasica from Pleasanton, CA, US",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_(352583119).jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Steve_Jobs_%28352583119%29.jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC BY 2.0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Attribution 2.0"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "date": "2007-01-09 10:54",
+  "date_field": "DateTimeOriginal",
+  "width": 1336,
+  "height": 990,
+  "bytes": 136372,
+  "sha256": "bbca926f44e25d0aa38e52a56c46e668db3c03b418c5f0c022e0de1ea9e18b1b",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04",
+  "credit": "\"Steve Jobs (352583119)\" by JD Lasica from Pleasanton, CA, US, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Steve_Jobs_(352583119).jpg",
+  "proof": "Q3-licence-proof.txt",
+  "note": "Its Flickr page says \"All rights reserved\" today. Wikimedia Commons recorded CC BY 2.0 on 22 April 2018. See the proof file. In the film the glasses pushed up on his head are retouched out.",
+  "locked": true
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "N69.jpg",
+  "code": "N69",
+  "slot": "House",
+  "archive": "Openverse",
+  "title": "Nokia House",
+  "author": "rp72",
+  "page": "https://www.flickr.com/photos/23981060@N00/6514908397",
+  "media": "https://live.staticflickr.com/7144/6514908397_bf7e7c2043_b.jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+  "basis": "stated on the photo's Flickr page",
+  "rights": [
+   {
+    "field": "license",
+    "text": "CC BY 2.0"
+   },
+   {
+    "field": "license_url",
+    "text": "https://creativecommons.org/licenses/by/2.0/"
+   }
+  ],
+  "date": "",
+  "date_field": "",
+  "width": 1024,
+  "height": 577,
+  "bytes": 116641,
+  "sha256": "a2d59bc442829e67dfcc71756433a8c97b854b823531e682c3a0218b36e24e1e",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T13:04:37+00:00",
+  "credit": "\"Nokia House\" by rp72, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/23981060@N00/6514908397",
+  "note": "Flickr lists an original of 3552 x 2000. It answered with this 1024 x 577 copy when asked for the original."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "N5800.jpg",
+  "code": "N5800",
+  "slot": "Delayed",
+  "archive": "Wikimedia Commons",
+  "title": "Nokia 5800 XpressMusic 3Q",
+  "author": "Conrad Longmore",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_5800_XpressMusic_3Q.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Nokia_5800_XpressMusic_3Q.jpg",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "basis": "Self, cc-zero",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Zero, Public Domain Dedication"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "date": "2009-01-23",
+  "date_field": "DateTimeOriginal",
+  "width": 1400,
+  "height": 1144,
+  "bytes": 335306,
+  "sha256": "ecb5c4a3a6c004c732371c2c6776d5dea39fbb89c7621f1cb8fd972362c2f077",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04",
+  "credit": "\"Nokia 5800 XpressMusic 3Q\" by Conrad Longmore, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nokia_5800_XpressMusic_3Q.jpg"
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "US6415138.jpg",
+  "code": "US6415138",
+  "slot": "Shown",
+  "archive": "U.S. Patent and Trademark Office, by Google Patents",
+  "title": "US 6,415,138 B2, sheet 1 of 3",
+  "author": "Nokia Mobile Phones Ltd; inventors Sirola and Jokinen",
+  "page": "https://patents.google.com/patent/US6415138B2/en",
+  "media": "",
+  "licence": "Patent document, no copyright notice",
+  "licence_url": "https://www.ecfr.gov/current/title-37/section-1.71",
+  "basis": "published patent",
+  "rights": [],
+  "date": "filed 1998-11-19, granted 2002-07-02",
+  "date_field": "the patent's first page",
+  "width": 2320,
+  "height": 3408,
+  "bytes": 490356,
+  "sha256": "536958a6ec5cc287354e0b7bdc1a8592c9b9ca219495f563f2aa3d298e7f03bf",
+  "cleared_by_hand": true,
+  "fetched": "2026-12-04",
+  "credit": "U.S. Patent 6,415,138 B2, Nokia Mobile Phones, sheet 1: https://patents.google.com/patent/US6415138B2/en",
+  "note": "A page of a patent document, as the U.S. Patent and Trademark Office published it. There is no copyright notice in its text, which an applicant has to put there to keep a right in it (37 CFR 1.71(d)).",
+  "locked": true
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "US20050237310.jpg",
+  "code": "US20050237310",
+  "slot": "Built",
+  "archive": "U.S. Patent and Trademark Office, by Google Patents",
+  "title": "US 2005/0237310 A1, sheet 2 of 3",
+  "author": "Nokia Corporation; inventors Fabritius and Hynninen",
+  "page": "https://patents.google.com/patent/US20050237310A1/en",
+  "media": "",
+  "licence": "Patent document, no copyright notice",
+  "licence_url": "https://www.ecfr.gov/current/title-37/section-1.71",
+  "basis": "published patent application",
+  "rights": [],
+  "date": "filed 2004-10-15, published 2005-10-27",
+  "date_field": "the application's first page",
+  "width": 2560,
+  "height": 3300,
+  "bytes": 856874,
+  "sha256": "e159c2cefb9b997fd003c34b1ca3234b88b88d3a153e0c9a92f362867c15a65b",
+  "cleared_by_hand": true,
+  "fetched": "2026-12-04",
+  "credit": "U.S. Patent Application 2005/0237310 A1, Nokia Corporation, sheet 2: https://patents.google.com/patent/US20050237310A1/en",
+  "note": "A page of a patent document, as the U.S. Patent and Trademark Office published it. There is no copyright notice in its text, which an applicant has to put there to keep a right in it (37 CFR 1.71(d)).",
+  "locked": true
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "R4.jpg",
+  "code": "R4",
+  "slot": "Boss",
+  "archive": "Wikimedia Commons",
+  "title": "Dmitry Medvedev and Olli-Pekka Kallasvuo 02",
+  "author": "Kremlin.ru",
+  "page": "https://commons.wikimedia.org/wiki/File:Dmitry_Medvedev_and_Olli-Pekka_Kallasvuo_02.jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dmitry_Medvedev_and_Olli-Pekka_Kallasvuo_02.jpg",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC BY 4.0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Attribution 4.0"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "field": "Attribution",
+    "text": "<a rel=\"nofollow\" class=\"external text\" href=\"http://kremlin.ru\">Kremlin.ru</a>"
+   }
+  ],
+  "date": "2010-06-03",
+  "date_field": "DateTimeOriginal",
+  "width": 1100,
+  "height": 678,
+  "bytes": 150271,
+  "sha256": "3d78e34c2ed691b58a50077796d5b8ead5164cab4d582d7a2f80152047ed48b2",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-05",
+  "note": "The picture search's own copy, 330 px wide, enlarged to 1100 px. The film shows him far out of focus.",
+  "credit": "\"Dmitry Medvedev and Olli-Pekka Kallasvuo 02\" by Kremlin.ru, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dmitry_Medvedev_and_Olli-Pekka_Kallasvuo_02.jpg",
+  "allow_low_res": true,
+  "low_res_why": "Enlarged from the 330 px copy. The film shows only him, behind the desk and far out of focus (stages/bosses.py SOFT), so no detail of his face is needed."
+ },
+ {
+  "crop": null,
+  "range": null,
+  "file": "S4.jpg",
+  "code": "S4",
+  "slot": "Elop",
+  "archive": "Wikimedia Commons",
+  "title": "Stephen Elop, CEO of Nokia (15246202295)",
+  "author": "Maurizio Pesce from Milan, Italia",
+  "page": "https://commons.wikimedia.org/wiki/File:Stephen_Elop,_CEO_of_Nokia_(15246202295).jpg",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Stephen_Elop%2C_CEO_of_Nokia_%2815246202295%29.jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "basis": "",
+  "rights": [
+   {
+    "field": "LicenseShortName",
+    "text": "CC BY 2.0"
+   },
+   {
+    "field": "UsageTerms",
+    "text": "Creative Commons Attribution 2.0"
+   },
+   {
+    "field": "LicenseUrl",
+    "text": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "date": "2014-02-24 09:45",
+  "date_field": "DateTimeOriginal",
+  "width": 5184,
+  "height": 3456,
+  "bytes": 4981067,
+  "sha256": "6e0bf4eeeecd4df97f2d8a2e94470ab523990ec1e9b2cd8942a3da848c7124f7",
+  "cleared_by_hand": false,
+  "fetched": "2026-12-04T23:31:18+00:00",
+  "credit": "\"Stephen Elop, CEO of Nokia (15246202295)\" by Maurizio Pesce from Milan, Italia, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Stephen_Elop,_CEO_of_Nokia_(15246202295).jpg"
+ }
+]

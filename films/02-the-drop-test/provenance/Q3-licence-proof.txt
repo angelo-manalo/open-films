@@ -1,0 +1,27 @@
+Proof of the licence for Q3.jpg, "Steve Jobs during his keynote at Macworld Expo 2007" by JD Lasica
+
+Page: https://commons.wikimedia.org/wiki/File:Steve_Jobs_(352583119).jpg
+Version read: https://commons.wikimedia.org/w/index.php?title=File:Steve_Jobs_(352583119).jpg&oldid=1007340206
+Read: 2026-12-04
+
+On 22 April 2018 the Commons licence robot FlickreviewR 2 opened the photo on Flickr and confirmed CC BY 2.0.
+On 2026-12-04 the photo's Flickr page (https://www.flickr.com/photos/jdlasica/352583119/) says "All rights reserved".
+
+The Commons page's raw text, unchanged:
+----------------------------------------------------------------
+== {{int:filedesc}} ==
+{{Information
+| Description = Steve Jobs during his keynote at Macworld Expo 2007.
+| Source      = [https://www.flickr.com/photos/jdlasica/352583119/ Steve Jobs]
+| Date        = 2007-01-09 10:54
+| Author      = [https://www.flickr.com/people/36521958135@N01 JD Lasica] from Pleasanton, CA, US
+| Permission  = 
+| other_versions=
+}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=jdlasica|sourceurl=https://flickr.com/photos/36521958135@N01/352583119|reviewdate=2018-04-22 08:12:17|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+[[Category:Steve Jobs in 2007]]
+[[Category:Macworld San Francisco 2007]]
+[[Category:Files from JD Lasica Flickr stream]]

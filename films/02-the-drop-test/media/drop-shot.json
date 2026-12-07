@@ -1,0 +1,7 @@
+{
+  "from": "the-drop-test.mp4, 0:00 to 0:05",
+  "fps": 30,
+  "let_go": 0.2,
+  "hit": 2.733,
+  "how": "Frames looked at one by one at 30 fps: the claw's lamp is red to frame 5 and green from frame 6 (0.200 s), its fingers open from frame 7; the phone is whole just above the floor on frame 81 (2.700 s) and has hit on frame 82 (2.733 s), its glass cracked and chips flying. stages/drop.py agrees: GO = .20, and HIT = end(1) + .04 = 2.69 + .04 = 2.73 s on the word clock, first shown on frame 82."
+}

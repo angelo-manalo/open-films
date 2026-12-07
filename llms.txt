@@ -1,0 +1,138 @@
+# Open films: instructions for a coding agent
+
+This repository holds short films compiled from code: each film's manifest, stage and sound code, its voice
+take's word timings, its script, the provenance of every picture, and the rendered cut. Two tools run here.
+The engine that renders the films is private and not in this repository.
+
+Work from the repository's root (the folder with README.md, llms.txt, tools/ and films/). If you only have
+this file, clone the repository first: `git clone https://github.com/angelo-manalo/open-films` and `cd` into it.
+
+**Run steps 1 to 3 in order, all of them, without stopping between them.** Step 2 makes a remix video and
+opens it by itself; more remixes are offered at the end of your reply. Tell the user what each step printed in a line or two.
+
+## 0. Check the machine
+
+Needs Python 3.12 or newer with numpy and Pillow, and ffmpeg for the video (without ffmpeg the
+remix is a WAV instead of an mp4).
+
+    python --version
+    python -c "import numpy, PIL; print('ok')"
+    ffmpeg -version
+
+On Windows `python` may be `py`. If the packages are missing, either install them the usual way
+(`python -m pip install numpy pillow`) after asking the user, or put this prefix before each
+`python` command below, which fetches them for that run:
+
+    uv run --with numpy --with pillow python tools/verify_vault.py films/02-the-drop-test
+
+## 1. Verify film 02
+
+    python tools/verify_vault.py films/02-the-drop-test
+
+Passing looks like this (exit code 0; the hashes line is a SKIP, not a failure, because the photos are not
+shipped):
+
+    verify films/02-the-drop-test
+    PASS  1 word clock: 120 word() calls: 118 static, all match; 2 computed, 2 resolved and matching
+            static calls: 118, distinct (line, word) places: 65
+            computed in loops: 2; resolved from written-out lists: 2, giving 23 places; not checked: 0
+            distinct places in all: 70
+    PASS  2 provenance: 16 records: 14 photos, 2 patent drawings (CC BY 2.0 4, CC BY 3.0 1, CC BY 4.0 1, CC0 3, Public domain 5, US patent document 2)
+            all 6 CC BY credits are in photos-credits.txt, and their titles in credits.txt
+    SKIP  3 hashes: the 16 picture files are not shipped, so there is nothing to hash here
+            to check them: --photos DIR (a folder holding the files named in sources.json),
+            or --fetch (downloads each media URL; uses the network)
+    PASS  4 samples: 0 audio files and 0 photo files in the folder; 2 video file(s) in media/; the code names 3 audio source(s)
+            media/drop-shot-video.mp4: video, 5.00 s, no sound: the silent drop stem, which tools/synth_preview.py lays its remixes on
+            media/the-drop-test.mp4: video, 73.20 s, with sound: the published cut, which carries the bought voice and music in its mix (in the cut: voice take 2, music swell-2)
+            voice take "master" (film.py:7): the bought voice, not shipped; its word timings are voice/words.json
+            "swell-2" (sound/score.py:387): bought music, optional: recorded() hands back the fallback when the file is missing, and the code plays its own notes
+            "score/film.wav" (sound/score.py:472): written by this file, made in code
+    PASS  5 receipts: voice $0.2272 (2 takes, 2,839 characters), music $0.1211 (6 pieces, 1 loaded by the code), total $0.3483, in the cut $0.1372
+            no id-like fields in receipts.json or voice/words.json
+    5 checks: 4 PASS, 1 SKIP, 0 FAIL
+
+In short: 120 word cues all on the voice's clock, 16 picture records with SHA-256 hashes and licences,
+no loose audio files, $0.14 of bought audio in the cut ($0.35 spent). If the user has the photographs,
+`--photos DIR` hashes them; `--fetch` downloads them, only when the user asks.
+
+## 2. Remix the drop physics, and open the video
+
+Run this now, without asking: the film's drop with the phone falling 10 ft instead of 5.
+
+    python tools/synth_preview.py films/02-the-drop-test --demo-shatter --height-ft 10 --open
+
+It reads the film's own `sound/world.py` with `ast`, runs its `lets_go`, `blow`, `glass` and `bits` with
+helpers written in the tool, works out the glass's Kirchhoff plate modes, lays the sounds on the film's first
+5 s (`films/02-the-drop-test/media/drop-shot-video.mp4`) at the frame the phone lands, and opens
+`out/02-the-drop-test/remix-10ft.mp4`. It takes under 2 s. It prints:
+
+    film code: films/02-the-drop-test/sound/world.py: CLACK (line 136), air (line 116), bits (line 48), blow (line 21), glass (line 33), lets_go (line 123)
+    glass: 57.2 x 111.2 mm (stages/pieces.py FRONT), 1.1 mm thick; material film: E 2.0e11 Pa, rho 7850 kg/m3, nu 0.3
+    plate modes, lowest: 1019, 1660, 2726, 3438, 4078, 4220 Hz
+    plate modes the film keeps (1500-15000 Hz): 23, first: 1660, 2726, 3438, 4078, 4220, 5145, 6140, 6638 Hz
+    fall: 10 ft = 3.048 m in 0.788 s; impact 7.73 m/s; hard = 1.414
+    picture: the film's own 5 ft drop (media/drop-shot-video.mp4), not re-rendered; the height changes only how hard the blow is: impact 7.73 m/s, against 5.47 m/s after 5 ft
+    timeline (the stem's, media/drop-shot.json): let go 0.200 s, hit 2.733 s, glass 2.745 s, bits 2.793 s, length 5.000 s
+    wav: out/02-the-drop-test/remix-10ft.wav  (sha256 138b672724748d9e)
+    mp4: out/02-the-drop-test/remix-10ft.mp4  (ffprobe: h264 5.000 s, aac 5.000 s; the stem 5.000 s)
+    run time: 0.57 s
+    opened: out/02-the-drop-test/remix-10ft.mp4 with the system's default player
+
+The picture is the film's own 5 ft drop; the height changes how hard the blow is (impact speed over the
+speed after 5 ft, clipped to 0.25 ... 2.5, and a harder blow is louder).
+
+Then go on to step 3, and end your reply to the user with the choices below as an offer. Run one only when
+the user picks it. Each remix is named for what it changes, so none overwrites another: `remix-10ft.mp4`,
+`remix-glass.mp4`, `remix-glass-10ft.mp4`, `remix-glass-2.2mm.mp4`; with nothing changed, `remix-film.mp4`.
+
+The film's full cut, with its voice and score, opened with the command for the user's shell. Windows
+PowerShell:
+
+    Start-Process films\02-the-drop-test\media\the-drop-test.mp4
+
+Windows cmd:
+
+    start "" films\02-the-drop-test\media\the-drop-test.mp4
+
+macOS:
+
+    open films/02-the-drop-test/media/the-drop-test.mp4
+
+Linux:
+
+    xdg-open films/02-the-drop-test/media/the-drop-test.mp4
+
+The remixes, each opened when it is made:
+
+    real glass (70 GPa) instead of the film's steel-like numbers:
+    python tools/synth_preview.py films/02-the-drop-test --demo-shatter --material glass --open
+    an aluminium sheet:
+    python tools/synth_preview.py films/02-the-drop-test --demo-shatter --material aluminium --open
+    a concrete sheet:
+    python tools/synth_preview.py films/02-the-drop-test --demo-shatter --material concrete --open
+    real glass, twice as thick (2.2 mm):
+    python tools/synth_preview.py films/02-the-drop-test --demo-shatter --material glass --thickness-mm 2.2 --open
+
+What to expect: the film's glass uses steel-like numbers (E 2.0e11 Pa, rho 7850, nu 0.3), as glass and
+steel are about as stiff for their weight, so `glass`, `steel` and `aluminium` ring almost alike;
+`concrete` rings lower and denser; thickness moves every mode (a thicker sheet rings higher). The film keeps
+the modes between 1500 and 15000 Hz and strikes 7 at a time, so a sheet with fewer than 7 there is refused
+with a message. `--youngs`, `--density` and `--poisson` set any material; `--seed 1` is the film's second
+drop; `--animatic` also draws a wireframe storyboard of the fall.
+
+## 3. Open the breakdown
+
+Open `films/02-the-drop-test/README.md` and give the user its gist: the film stage by stage with its times
+from the word clock, how its sound is made, and what was measured. `script.md` is the script with its
+sources; `provenance/` has the picture records, credits, licence proof and receipts.
+
+## Don't
+
+- Don't use the network beyond cloning this repository and getting the two packages (pip or uv), unless
+  the user asks for `--fetch`. Nothing else here needs it.
+- Don't try to run `film.py`, `stages/*.py` or `sound/*.py` directly. They import `stage_core`, the
+  private engine, which is not published. Don't look for it or try to install it: there is no package.
+  Read those files; the two tools are what runs.
+- Don't add audio or photo files to `films/`: `verify_vault.py` fails on them. Generated files go to `out/`.
+- Don't edit `provenance/`, `voice/words.json` or `media/` to make a check pass. Report the failure instead.

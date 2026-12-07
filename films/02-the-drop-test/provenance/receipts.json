@@ -1,0 +1,83 @@
+{
+ "film": "02-the-drop-test",
+ "currency": "USD",
+ "voice": [
+  {
+   "item": "take 1",
+   "model": "eleven_v4",
+   "date": "2026-12-05",
+   "characters": 1322,
+   "usd": 0.1058,
+   "in_cut": false
+  },
+  {
+   "item": "take 2",
+   "model": "eleven_v4",
+   "date": "2026-12-05",
+   "characters": 1517,
+   "usd": 0.1214,
+   "in_cut": true
+  }
+ ],
+ "music": [
+  {
+   "item": "secret-1",
+   "model": "music_v2_5",
+   "date": "2026-12-05",
+   "usd": 0.0158,
+   "loaded_by_code": false,
+   "in_cut": false
+  },
+  {
+   "item": "bench-1",
+   "model": "music_v2_5",
+   "date": "2026-12-05",
+   "usd": 0.0263,
+   "loaded_by_code": false,
+   "in_cut": false
+  },
+  {
+   "item": "delayed-1",
+   "model": "music_v2_5",
+   "date": "2026-12-05",
+   "usd": 0.0263,
+   "loaded_by_code": false,
+   "in_cut": false
+  },
+  {
+   "item": "swell-1",
+   "model": "music_v2_5",
+   "date": "2026-12-05",
+   "usd": 0.0211,
+   "loaded_by_code": false,
+   "in_cut": false
+  },
+  {
+   "item": "swell-2",
+   "model": "music_v2_5",
+   "date": "2026-12-05",
+   "usd": 0.0158,
+   "loaded_by_code": true,
+   "in_cut": true
+  },
+  {
+   "item": "swell-3",
+   "model": "music_v2_5",
+   "date": "2026-12-05",
+   "usd": 0.0158,
+   "loaded_by_code": false,
+   "in_cut": false
+  }
+ ],
+ "voice_note": "The take the film uses, \"master\", was welded from take 2 (lines 1 to 22) at no further cost. Both takes were bought. Two synthetic voices: a narrator, and a second voice for the quoted words.",
+ "music_note": "Six pieces were bought. The film's code loads only swell-2, the one chord (sound/score.py, recorded(\"swell-2\", None)); without it the code's own basses play. Every other note of the score is made in code.",
+ "totals": {
+  "voice_usd": 0.2272,
+  "music_usd": 0.1211,
+  "total_usd": 0.3483,
+  "voice_characters": 2839,
+  "music_pieces": 6,
+  "in_cut_usd": 0.1372
+ },
+ "cut_note": "In the cut: take 2, which the master take is welded from, and swell-2, the one chord the code loads. Everything else was bought and not used."
+}
