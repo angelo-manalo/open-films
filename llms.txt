@@ -53,7 +53,7 @@ shipped):
     5 checks: 4 PASS, 1 SKIP, 0 FAIL
 
 In short: 120 word cues all on the voice's clock, 16 picture records with SHA-256 hashes and licences,
-no loose audio files, $0.14 of bought audio in the cut ($0.35 spent). If the user has the photographs,
+no loose audio files, $0.14 of licensed audio in the cut ($0.35 spent). If the user has the photographs,
 `--photos DIR` hashes them; `--fetch` downloads them, only when the user asks.
 
 ## 2. Remix the drop physics, and open the video

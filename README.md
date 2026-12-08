@@ -61,8 +61,6 @@ def high(t, k):
 
 No keyframes. Every move waits for a spoken word, like `word(9, expect="expensive")`. Re-record the voice and the film re-times itself. ([`stages/bench.py`](films/02-the-drop-test/stages/bench.py), shortened.)
 
-<img src="media/receipts-bar.svg" width="100%" alt="Cost per film: a motion studio $3,000 to $10,000; AI video generators not compared, as they have no verifiable sources; Film 02 $0.14 in the cut, with 120 word-locked cues and 16 verified archive sources">
-
 ## AI video vs. code-compiled film
 
 | | AI video generators | Film 02 |
@@ -71,7 +69,7 @@ No keyframes. Every move waits for a spoken word, like `word(9, expect="expensiv
 | Text | Garbled letters | Sharp 1998 and 2004 Nokia patents, real internal quotes |
 | Sound effects | Stock whooshes | Made in code; zero audio files |
 | Editing | Re-roll and pray | Plain-text code you can read, edit, and diff |
-| Cost | $20–$80+ in video credits | **$0.14**, receipts in the repo |
+| Cost | Paid in video credits | **$0.14** of licensed audio in the cut, receipts in the repo |
 
 ## The films
 
@@ -90,7 +88,7 @@ No keyframes. Every move waits for a spoken word, like `word(9, expect="expensiv
 | Verified archive sources | 14 photos, 2 USPTO patents; all 16 match their SHA-256 | checks 2 and 3 |
 | Archive search | 2,741 candidates; 894 turned down for their licence | the film's README |
 | Audio files | 0 sound-effect files | check 4 |
-| Cost | $0.14 in the cut, $0.35 spent | check 5 |
+| Licensed audio | $0.14 in the cut, $0.35 spent | check 5 |
 
 </details>
 
