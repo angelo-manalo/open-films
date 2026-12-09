@@ -2,7 +2,9 @@
 
 **Films built like software—not hallucinated by AI video models.**
 
-Real archives, real US patents, 3D cameras, and sound made by code. Change the physics and hear it in under 2 seconds.
+Real archives, real US patents, 3D cameras, and sound effects made by code. Change the physics and hear it in under 2 seconds.
+
+> **What's here and what isn't:** this repo is the full readable source of Film 02 (scenes, timing, sound, sources, receipts) plus tools you can run today (the verifier and the sound remix). The render engine is private for now, so the scenes read like source but don't render on your machine yet.
 
 <!-- DRAG-DROP the-drop-test-share.mp4 HERE ON GITHUB WEB AFTER PUSH FOR INLINE SOUND PLAYER -->
 
@@ -85,7 +87,7 @@ No keyframes. Every move waits for a spoken word, like `word(9, expect="expensiv
 | | Measured | Checked by |
 |---|---|---|
 | Word-locked timeline | 120 cues, all matching the narration | `verify_vault.py` check 1 |
-| Verified archive sources | 14 photos, 2 USPTO patents; all 16 match their SHA-256 | checks 2 and 3 |
+| Verified archive sources | 14 photos, 2 USPTO patents, all 16 with a recorded SHA-256. With `--fetch`, 9 photos re-download and match; 5 (C13, G123, H36, D2, R4) were hashed from search thumbnails, so they differ from the originals | checks 2 and 3 |
 | Archive search | 2,741 candidates; 894 turned down for their licence | the film's README |
 | Audio files | 0 sound-effect files | check 4 |
 | Licensed audio | $0.14 in the cut, $0.35 spent | check 5 |
