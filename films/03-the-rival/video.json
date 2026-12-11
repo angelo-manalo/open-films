@@ -1,0 +1,30 @@
+{
+ "glComposition": "PlayStationRivalGL",
+ "engine": "gl",
+ "name": "playstation-rival",
+ "script": "script.md",
+ "voice": "playstation-remake/data/voice_tight.wav",
+ "musicBed": "bed__eleven-ps-01.mp3",
+ "musicBedPath": "playstation-rival/data/bed_v5.wav",
+ "sfxSource": "eleven-bb",
+ "audio": "psr/mix.wav",
+ "fx": "dossier",
+ "accent": "cobalt",
+ "musicUnderVoice": 11,
+ "musicLiftGaps": 10,
+ "voicePocketDb": 3,
+ "voicePocketFast": true,
+ "musicGivesWay": [
+  {
+   "from": 41.55,
+   "to": 42.5,
+   "db": 6
+  },
+  {
+   "from": 60.35,
+   "to": 66.0,
+   "db": 13
+  }
+ ],
+ "ceilingDb": -2.1
+}

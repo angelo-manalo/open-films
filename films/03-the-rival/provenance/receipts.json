@@ -1,0 +1,103 @@
+{
+ "film": "03-the-rival",
+ "currency": "USD",
+ "voice": [
+  {
+   "item": "take 1",
+   "model": "eleven_v4",
+   "date": "2026-12-03",
+   "characters": 1552,
+   "credits": 683,
+   "usd": null,
+   "in_cut": true
+  },
+  {
+   "item": "take 2",
+   "model": "eleven_v4",
+   "date": "2026-12-03",
+   "characters": 1552,
+   "credits": 683,
+   "usd": null,
+   "in_cut": false
+  },
+  {
+   "item": "take 3",
+   "model": "eleven_v4",
+   "date": "2026-12-03",
+   "characters": 1552,
+   "credits": 683,
+   "usd": null,
+   "in_cut": false
+  }
+ ],
+ "music": [
+  {
+   "item": "score, act 1",
+   "model": "music_v2_5",
+   "date": "2026-12-11",
+   "credits": null,
+   "usd": null,
+   "loaded_by_code": true,
+   "in_cut": true
+  },
+  {
+   "item": "score, act 2",
+   "model": "music_v2_5",
+   "date": "2026-12-11",
+   "credits": null,
+   "usd": null,
+   "loaded_by_code": true,
+   "in_cut": true
+  },
+  {
+   "item": "score, act 3",
+   "model": "music_v2_5",
+   "date": "2026-12-11",
+   "credits": null,
+   "usd": null,
+   "loaded_by_code": true,
+   "in_cut": true
+  },
+  {
+   "item": "earlier score",
+   "model": "music_v2_5",
+   "date": "2026-12-01",
+   "credits": null,
+   "usd": null,
+   "loaded_by_code": false,
+   "in_cut": false
+  }
+ ],
+ "sound_effects": [
+  {
+   "item": "new effect files",
+   "date": "2026-12-11",
+   "files": 13,
+   "files_in_cut": 10,
+   "credits": 656,
+   "usd": null
+  },
+  {
+   "item": "older paper take",
+   "date": "2026-11-30",
+   "files": 1,
+   "files_in_cut": 1,
+   "credits": 9,
+   "usd": null
+  }
+ ],
+ "voice_note": "Three takes of one script were bought, one synthetic narrator voice. The film uses take 1, cut down in code. \"credits\" is what the service reported charging for each take, in its own units. No price in dollars was written down, so \"usd\" is null, which means not recorded, not free. An earlier version of this Short had a voice take of its own; this film doesn't use it, and it isn't counted here.",
+ "music_note": "Three pieces, one per act, were bought for this cut. The service didn't report their charge; the script that made them estimated 152, 454 and 470 credits. An earlier score, bought for an earlier version of this Short, is no longer in the film.",
+ "totals": {
+  "voice_usd": null,
+  "music_usd": null,
+  "total_usd": null,
+  "voice_characters": 4656,
+  "voice_credits": 2049,
+  "music_pieces": 4,
+  "in_cut_usd": null,
+  "sound_effect_files": 14,
+  "sound_effect_credits": 665
+ },
+ "cut_note": "In the cut: voice take 1, the three score pieces, 10 of the 13 new effect files and the older paper take. Voice takes 2 and 3 and the earlier score aren't used."
+}

@@ -1,0 +1,42 @@
+{
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 1411,
+ "voice": "psp/mix.wav",
+ "musicOut": 0.1,
+ "sfx": [
+  {"key": "stamp", "f": 0, "db": -8, "file": "stamp__pixabay-81635.mp3", "pitch": -5, "room": -2},
+  {"key": "sub", "f": 0, "db": -8, "file": "sub__synth-02.wav"},
+  {"key": "case_click", "f": 233, "db": -7, "file": "case_click__eleven-bb-01.mp3", "pitch": -3, "room": -4},
+  {"key": "wood", "f": 233, "db": -13, "file": "wood__mixkit-2182.wav", "pitch": -4, "room": -4},
+  {"key": "press", "f": 270, "db": -10, "file": "press__synth-02.wav", "room": -5},
+  {"key": "stamp", "f": 440, "db": -5, "file": "stamp__eleven-bb-02.mp3", "pitch": -6, "room": 0},
+  {"key": "sub", "f": 440, "db": -10, "file": "sub__synth-01.wav"},
+  {"key": "stamp", "f": 560, "db": -11, "file": "stamp__pixabay-81635.mp3", "pitch": -7, "room": 0},
+  {"key": "drop", "f": 696, "db": 2, "file": "drop__synth-01.wav", "room": -12},
+  {"key": "tear", "f": 696, "db": -4, "file": "tear__synth-02.wav", "room": -14},
+  {"key": "swell", "f": 765, "db": -4, "file": "swell__synth-01.wav", "room": -14},
+  {"key": "plug", "f": 825, "db": -4, "file": "plug__synth-01.wav", "room": -8},
+  {"key": "discs", "f": 1115, "db": -9, "file": "discs__synth-01.wav", "room": -8},
+  {"key": "drag", "f": 1254, "db": -13, "file": "drag__synth-01.wav", "room": -8}
+ ],
+ "musicDips": [
+  {"from": 696, "to": 765}
+ ],
+ "rings": [
+  {"from": 720, "to": 739},
+  {"from": 792, "to": 811}
+ ],
+ "beds": [
+  {"file": "hall__mixkit-432.wav", "at": 4.4, "from": 270, "to": 464, "db": -15, "in": 0.5, "out": 0.4},
+  {"file": "hall__mixkit-364.wav", "at": 3.0, "from": 270, "to": 696, "db": -17, "in": 0.9, "lp": 2600},
+  {"file": "cord_air__synth-01.wav", "at": 0, "from": 805, "to": 827, "db": -15, "in": 0.01, "out": 0.02}
+ ],
+ "scenes": [
+  {"id": "machine", "page": "ink", "from": 0, "dur": 270, "cues": {}, "caption": [], "tr": "cut"},
+  {"id": "booth", "page": "ink", "from": 270, "dur": 176, "cues": {}, "caption": [], "tr": "cut"},
+  {"id": "man", "page": "ink", "from": 446, "dur": 222, "cues": {}, "caption": [], "tr": "cut"},
+  {"id": "table", "page": "ink", "from": 668, "dur": 743, "cues": {}, "caption": [], "tr": "cut"}
+ ]
+}
