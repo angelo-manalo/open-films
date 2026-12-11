@@ -1,0 +1,607 @@
+{
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 4326,
+ "voice": "psr/mix.wav",
+ "musicOut": 0.1,
+ "sfx": [
+  {
+   "key": "drop",
+   "f": 0,
+   "db": 3,
+   "file": "open__rival-v5.wav",
+   "clear": 16,
+   "clearAfter": 0.05
+  },
+  {
+   "key": "stamp",
+   "f": 0,
+   "db": 3,
+   "file": "stamp__pixabay-81635.mp3",
+   "clear": 14,
+   "clearAfter": 0.05
+  },
+  {
+   "key": "sub",
+   "f": 0,
+   "db": 3,
+   "file": "kick_0__rival-v5.wav",
+   "clear": 14,
+   "clearAfter": 0.05
+  },
+  {
+   "key": "drop",
+   "f": 233,
+   "db": 3,
+   "file": "cartridge__rival-v5.wav",
+   "clear": 12
+  },
+  {
+   "key": "case_click",
+   "f": 233,
+   "db": 0,
+   "file": "case_click__eleven-bb-01.mp3",
+   "clear": 12
+  },
+  {
+   "key": "wood",
+   "f": 233,
+   "db": 0,
+   "file": "wood__mixkit-2182.wav",
+   "clear": 12
+  },
+  {
+   "key": "drop",
+   "f": 270,
+   "db": 4,
+   "file": "spotlight__rival-v5.wav"
+  },
+  {
+   "key": "stamp",
+   "f": 440,
+   "db": 0,
+   "file": "stamp__elevenlabs-01.mp3"
+  },
+  {
+   "key": "sub",
+   "f": 440,
+   "db": 0,
+   "file": "kick_440__rival-v5.wav"
+  },
+  {
+   "key": "stamp",
+   "f": 560,
+   "db": 0,
+   "file": "stamp__eleven-bb-02.mp3"
+  },
+  {
+   "key": "drop",
+   "f": 692,
+   "db": 8,
+   "file": "betrayal__rival-v5.wav",
+   "clear": 20,
+   "clearAfter": 0.08
+  },
+  {
+   "key": "plug",
+   "f": 744,
+   "db": 0,
+   "file": "page_in__rival-v5.wav"
+  },
+  {
+   "key": "plug",
+   "f": 825,
+   "db": 2,
+   "file": "cord_in__rival-v5.wav",
+   "clear": 9,
+   "clearAfter": 0.02
+  },
+  {
+   "key": "discs",
+   "f": 1115,
+   "db": 2,
+   "file": "jewel_case__rival-v5.wav"
+  },
+  {
+   "key": "drop",
+   "f": 1255,
+   "db": 0,
+   "file": "dragged__rival-v5.wav",
+   "clear": 10
+  },
+  {
+   "key": "paper",
+   "f": 1413,
+   "db": 2,
+   "file": "paper__eleven-bb-01.mp3",
+   "clear": 10
+  },
+  {
+   "key": "sub",
+   "f": 1413,
+   "db": 0,
+   "file": "kick_1413__rival-v5.wav",
+   "clear": 8
+  },
+  {
+   "key": "paper",
+   "f": 1516,
+   "db": 0,
+   "file": "paper__mixkit-1530.wav",
+   "clear": 10,
+   "clearAfter": 0.03
+  },
+  {
+   "key": "plug",
+   "f": 1870,
+   "db": 3,
+   "file": "slats__rival-v5.wav"
+  },
+  {
+   "key": "paper",
+   "f": 2228,
+   "db": 0,
+   "file": "stamp__pixabay-81635.mp3"
+  },
+  {
+   "key": "tear",
+   "f": 2334,
+   "db": 0,
+   "file": "tear_thin__rival-v5.wav"
+  },
+  {
+   "key": "tear",
+   "f": 2390,
+   "db": 0,
+   "file": "tear_mid__rival-v5.wav",
+   "clear": 11
+  },
+  {
+   "key": "tear",
+   "f": 2425,
+   "db": 2,
+   "file": "tear_thick__rival-v5.wav",
+   "clear": 7,
+   "clearAfter": 0.05
+  },
+  {
+   "key": "drop",
+   "f": 2493,
+   "db": 0,
+   "file": "name__rival-v5.wav",
+   "clear": 10,
+   "clearAfter": 0.06
+  },
+  {
+   "key": "plug",
+   "f": 2598,
+   "db": 0,
+   "file": "lid__rival-v5.wav"
+  },
+  {
+   "key": "plug",
+   "f": 2808,
+   "db": 1,
+   "file": "shell_open__rival-v5.wav",
+   "clear": 10,
+   "clearAfter": 0.02
+  },
+  {
+   "key": "drop",
+   "f": 2914,
+   "db": 2,
+   "file": "snatch__rival-v5.wav",
+   "clear": 8,
+   "clearAfter": 0.05
+  },
+  {
+   "key": "drop",
+   "f": 3294,
+   "db": 5,
+   "file": "lights_out__rival-v5.wav"
+  },
+  {
+   "key": "drop",
+   "f": 3416,
+   "db": 0,
+   "file": "sign_33__rival-v5.wav",
+   "clear": 15,
+   "clearAfter": 0.045
+  },
+  {
+   "key": "swell",
+   "f": 3625,
+   "db": 3,
+   "file": "rise_hundred__rival-v5.wav",
+   "clear": 10
+  },
+  {
+   "key": "drop",
+   "f": 3625,
+   "db": 6,
+   "file": "hundred__rival-v5.wav",
+   "clear": 20,
+   "clearAfter": 0.05
+  },
+  {
+   "key": "drop",
+   "f": 3907,
+   "db": 4,
+   "file": "rival__rival-v5.wav",
+   "clear": 20,
+   "clearAfter": 0.025
+  },
+  {
+   "key": "plug",
+   "f": 4098,
+   "db": 3,
+   "file": "tooth__rival-v5.wav",
+   "clear": 16
+  },
+  {
+   "key": "stamp",
+   "f": 4142,
+   "db": 0,
+   "file": "stamp__elevenlabs-01.mp3"
+  },
+  {
+   "key": "drop",
+   "f": 4308,
+   "db": 5,
+   "file": "last_lamp__rival-v5.wav"
+  }
+ ],
+ "musicDips": [
+  {
+   "from": 420,
+   "to": 765
+  },
+  {
+   "from": 1671,
+   "to": 1706
+  },
+  {
+   "from": 2454,
+   "to": 2493
+  },
+  {
+   "from": 3499,
+   "to": 3628
+  }
+ ],
+ "rings": [
+  {
+   "from": 720,
+   "to": 739
+  },
+  {
+   "from": 792,
+   "to": 811
+  },
+  {
+   "from": 1650,
+   "to": 1671
+  },
+  {
+   "from": 2445,
+   "to": 2454
+  },
+  {
+   "from": 3499,
+   "to": 3539
+  }
+ ],
+ "beds": [
+  {
+   "file": "cameras__rival-v5.wav",
+   "at": 0,
+   "from": 264,
+   "to": 430,
+   "db": 3,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 9
+  },
+  {
+   "file": "hall_air__rival-v5.wav",
+   "at": 0,
+   "from": 421,
+   "to": 696,
+   "db": -15,
+   "in": 0.002,
+   "out": 0.03,
+   "kind": "place"
+  },
+  {
+   "file": "mic_tap__rival-v5.wav",
+   "at": 0,
+   "from": 457,
+   "to": 480,
+   "db": 9,
+   "in": 0.002,
+   "out": 0.03
+  },
+  {
+   "file": "footsteps__rival-v5.wav",
+   "at": 0,
+   "from": 477,
+   "to": 673,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03
+  },
+  {
+   "file": "lens_air_0__rival-v5.wav",
+   "at": 0,
+   "from": 1356,
+   "to": 1442,
+   "db": -7,
+   "in": 0.002,
+   "out": 0.03,
+   "kind": "place",
+   "clear": 5
+  },
+  {
+   "file": "lens_rustle_0__rival-v5.wav",
+   "at": 0,
+   "from": 1395,
+   "to": 1421,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 8
+  },
+  {
+   "file": "lens_air_1__rival-v5.wav",
+   "at": 0,
+   "from": 3261,
+   "to": 3365,
+   "db": -7,
+   "in": 0.002,
+   "out": 0.03,
+   "kind": "place",
+   "clear": 5
+  },
+  {
+   "file": "lens_rustle_1__rival-v5.wav",
+   "at": 0,
+   "from": 3279,
+   "to": 3305,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 8
+  },
+  {
+   "file": "lens_air_2__rival-v5.wav",
+   "at": 0,
+   "from": 3795,
+   "to": 3863,
+   "db": -7,
+   "in": 0.002,
+   "out": 0.03,
+   "kind": "place",
+   "clear": 5
+  },
+  {
+   "file": "lens_rustle_2__rival-v5.wav",
+   "at": 0,
+   "from": 3815,
+   "to": 3841,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 8
+  },
+  {
+   "file": "discs_fan__rival-v5.wav",
+   "at": 0,
+   "from": 1198,
+   "to": 1230,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03
+  },
+  {
+   "file": "clockwork__rival-v5.wav",
+   "at": 0,
+   "from": 1557,
+   "to": 1697,
+   "db": 1,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 7
+  },
+  {
+   "file": "newspaper__rival-v5.wav",
+   "at": 0,
+   "from": 1919,
+   "to": 2143,
+   "db": 3,
+   "in": 0.002,
+   "out": 0.03
+  },
+  {
+   "file": "glass_bloom__rival-v5.wav",
+   "at": 0,
+   "from": 2550,
+   "to": 2660,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 10
+  },
+  {
+   "file": "spin_up__rival-v5.wav",
+   "at": 0,
+   "from": 2641,
+   "to": 2693,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03
+  },
+  {
+   "file": "cartridges__rival-v5.wav",
+   "at": 0,
+   "from": 2715,
+   "to": 2782,
+   "db": 3,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 7
+  },
+  {
+   "file": "cards__rival-v5.wav",
+   "at": 0,
+   "from": 2970,
+   "to": 3248,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03
+  },
+  {
+   "file": "relays_33__rival-v5.wav",
+   "at": 0,
+   "from": 3299,
+   "to": 3452,
+   "db": 1,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 8
+  },
+  {
+   "file": "relays_100__rival-v5.wav",
+   "at": 0,
+   "from": 3551,
+   "to": 3618,
+   "db": 3,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 11
+  },
+  {
+   "file": "ratchet_1__rival-v5.wav",
+   "at": 0,
+   "from": 3952,
+   "to": 3985,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 8
+  },
+  {
+   "file": "ratchet_2__rival-v5.wav",
+   "at": 0,
+   "from": 4110,
+   "to": 4131,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 8
+  },
+  {
+   "file": "toy_walk__rival-v5.wav",
+   "at": 0,
+   "from": 4154,
+   "to": 4281,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 10
+  },
+  {
+   "file": "town_off__rival-v5.wav",
+   "at": 0,
+   "from": 4243,
+   "to": 4309,
+   "db": 0,
+   "in": 0.002,
+   "out": 0.03,
+   "clear": 10
+  }
+ ],
+ "scenes": [
+  {
+   "id": "machine",
+   "page": "ink",
+   "from": 0,
+   "dur": 270,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "booth",
+   "page": "ink",
+   "from": 270,
+   "dur": 176,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "man",
+   "page": "ink",
+   "from": 446,
+   "dur": 222,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "table",
+   "page": "ink",
+   "from": 668,
+   "dur": 743,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "board",
+   "page": "ink",
+   "from": 1411,
+   "dur": 167,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "toy",
+   "page": "ink",
+   "from": 1578,
+   "dur": 370,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "back",
+   "page": "ink",
+   "from": 1948,
+   "dur": 632,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "makers",
+   "page": "ink",
+   "from": 2580,
+   "dur": 714,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  },
+  {
+   "id": "town",
+   "page": "ink",
+   "from": 3294,
+   "dur": 1032,
+   "cues": {},
+   "caption": [],
+   "tr": "cut"
+  }
+ ]
+}
