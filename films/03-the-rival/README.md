@@ -1,19 +1,19 @@
 # 03 The rival
 
-How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival. Posted as "Nintendo Dumped Sony on Stage in 1991".
+How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival. Titled "Nintendo Dumped Sony on Stage in 1991".
 
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><img src="media/gifs/1-prototype.gif" width="180" alt="A wind-up console on a boardroom table in barred sunlight; the camera pushes past it to Ken Kutaragi holding up a torn photo"><br><sub><b>0:26</b> The prototype winds down</sub></td>
-<td width="25%" align="center" valign="top"><img src="media/gifs/2-disc.gif" width="180" alt="Play meets Station; the console's lid lifts and its 650 MB disc spins up into the lens"><br><sub><b>0:41</b> 650 MB, straight at you</sub></td>
-<td width="25%" align="center" valign="top"><img src="media/gifs/3-cartridges.gif" width="180" alt="A cartridge opens on top of a tall stack; cards reading Enix, Capcom, Namco and Final Fantasy walk away from it"><br><sub><b>0:46</b> The game makers walk</sub></td>
-<td width="25%" align="center" valign="top"><img src="media/gifs/4-two-towers.gif" width="180" alt="The wind-up console walks toward us, with towers marked 33 and 100 million behind it, until the lights go out"><br><sub><b>1:06</b> 33 million against 100 million</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/1-prototype.gif" width="180" alt="A wind-up console on a boardroom table in barred sunlight; the camera pushes past it to Ken Kutaragi holding up a torn photo"><br><sub><b>0:27</b> The prototype winds down</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/2-disc.gif" width="180" alt="Play meets Station; the console's lid lifts and its 650 MB disc spins up into the lens"><br><sub><b>0:42</b> 650 MB, straight at you</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/3-cartridges.gif" width="180" alt="A cartridge opens on top of a tall stack; cards reading Enix, Capcom, Namco and Final Fantasy walk away from it"><br><sub><b>0:47</b> The game makers walk</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/4-two-towers.gif" width="180" alt="The wind-up console walks toward us, with towers marked 33 and 100 million behind it, until the picture starts to tear"><br><sub><b>1:07</b> 33 million against 100 million</sub></td>
 </tr>
 </table>
 
-**[▶ Watch the film](media/the-rival.mp4?raw=true)** (with sound, 26 MB download)
+**[▶ Watch the film](media/the-rival.mp4?raw=true)** (with sound, 25 MB download)
 
-72.1 seconds (1080x1920 at 30 fps), with a synthetic narrator. The cut in this folder is 720x1280.
+72.8 seconds (720x1280 at 30 fps), with a synthetic narrator. It opens on a photo torn into view and tears back to it at the end, so it loops.
 
 **For reading.** The scenes need the private engine (the `gl/` and `lib/` modules they import, and the shared sound and mix scripts under `engine/scripts`), so they don't render on their own. The scripts also read photos and recordings that aren't here.
 
@@ -24,7 +24,7 @@ How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival. P
 | `scenes/playstation-proof/` | The first four scenes, 0 to 23.5 s: the machine, the show, the stage, the torn photo |
 | `scenes/playstation-toys/` | Three scenes at Sony's boardroom table, 23.5 to 43 s |
 | `scenes/playstation-rival/` | The last two, 43 to 72.1 s. Its `GLScenes.tsx` lists the whole film, and its `timeline.json` times it |
-| `scripts/` | Python that prepares the pictures from the photos, and builds the timelines |
+| `scripts/` | Python that prepares the pictures from the photos and builds the timelines; `playstation-rival/v3.py` makes the opening and the loop |
 | `sound/` | The voice cuts, and `playstation-rival/sound_v7.py`, which builds the whole film's sound |
 | `voice/words.json` | The narrator's words and when each is said |
 | `script.md` | [The script](script.md), its fact notes and sources |
@@ -34,11 +34,13 @@ How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival. P
 
 ## Stage by stage
 
-The film was made in three parts, each in its own folder. The first has four scenes; each later part's `GLScenes.tsx` takes the list before it and adds its own, three and then two.
+The film opens with 1.2 s that no scene draws: the last shot tears apart over a photo of the prototype, under the words NINTENDO BUILT ITS BIGGEST RIVAL. Then it cuts to scene 1. As the last word ends the tear starts again and runs into that first frame ([`v3.py`](scripts/playstation-rival/v3.py)).
+
+The scenes were made in three parts, each in its own folder. The first has four scenes; each later part's `GLScenes.tsx` takes the list before it and adds its own, three and then two.
 
 Timing is by hand. A move happens at a number written in the scene's file, in frames (60 a second) or in seconds, often with the spoken word it goes with in a comment beside it. No scene reads `voice/words.json`, so a new voice take wouldn't re-time the film. The sound isn't typed in twice: `sound/playstation-rival/moves.mjs` reads its moments out of the scene code, so move something in a scene and its sound goes with it.
 
-The times below come from the three `timeline.json` files and the scenes' constants. The descriptions are the code's own comments, shortened. The cues are ones the code ties to a word, in seconds.
+The times below come from the three `timeline.json` files and the scenes' constants. The descriptions are the code's own comments, shortened. The cues are ones the code ties to a word, in seconds. All times here are the scenes' own; in the film, add 1.2 s.
 
 | # | Scene | From - to (s) | What happens | Cues |
 |---|---|---|---|---|
@@ -50,7 +52,7 @@ The times below come from the three `timeline.json` files and the scenes' consta
 | 6 | `playstation-toys/second.tsx` | 26.30 - 32.47 | One shot: down on the table, past the machine as a wind-up toy running down, to Ken Kutaragi at the far end, holding up the torn half. | over his name card 29.67 ("Ken Kutaragi"); closest to his hand by 31.27 ("not") |
 | 7 | `playstation-toys/third.tsx` | 32.47 - 43.00 | The half comes back down the table, a newspaper headline pasted on its back. It is turned over and torn three times, until only the name is left. A new print is pushed in under it, and its "Station" goes on where the old "Play" ends. | turned over 36.92 ("yes"); the first tear goes 38.90 ("alone"); "Station" arrives 41.55 ("PlayStation") |
 | 8 | `playstation-rival/makers.tsx` | 43.00 - 54.90 | The game makers' bench. The new machine's lid lifts and its disc flies at the lens. Ten cartridges land on it, the top one is opened, and the disc is snatched from under the pile. Cards with game makers' names get up and walk off. Last, alone, FINAL FANTASY walks over to a PlayStation. | the disc starts to spin 44.02 ("discs"); FINAL FANTASY's last step 53.96 ("PlayStation") |
-| 9 | `playstation-rival/town.tsx` | 54.90 - 72.10 | The bosses' table at night: two paper houses, and every lit window is a million homes. 33 light up in Nintendo's; 102 in Sony's, with three times the floors. The wind-up toy walks at us, and the town goes out. | the 33 sign 56.98 ("33"); the 100 sign 60.46 ("100"); a lamp on the toy 69.03 ("Today"); Nintendo's house goes out 70.72 ("biggest"), Sony's 71.49, after the last word |
+| 9 | `playstation-rival/town.tsx` | 54.90 - 71.37 | The bosses' table at night: two paper houses, and every lit window is a million homes. 33 light up in Nintendo's; 102 in Sony's, with three times the floors. The wind-up toy walks at us, Nintendo's house goes out, and the picture starts to tear. | the 33 sign 56.98 ("33"); the 100 sign 60.46 ("100"); a lamp on the toy 69.03 ("Today"); Nintendo's house goes out 70.72 ("biggest") |
 
 ## How it's made
 
@@ -84,18 +86,18 @@ The sound uses the same lines. `sound/playstation-rival/moves.mjs` reads them ou
 
 **Most sound effects are made in code**: 77 of the 95 effect cues. The other 18 are cut from ElevenLabs recordings. [`sound_v7.py`](sound/playstation-rival/sound_v7.py) places them all; [`eleven_v6.py`](sound/playstation-rival/eleven_v6.py) holds the prompts the recordings and the score were made from.
 
-**One room runs through the whole film.** A room tone plays unbroken from the first frame to the last, every effect goes through the same small room, and the music and effects dip by 2.5 dB under the voice.
+**One room runs through the whole film.** A room tone plays unbroken from the first frame to the last, every effect goes through the same small room, and the music and effects dip by 2.5 dB under the voice. At the loop point, the sound of the tear runs from the last frame into the first.
 
 ## Telemetry
 
 | What | Measured | From |
 |---|---|---|
-| Length | 72.1 s: a timeline of 4,326 frames at 60 a second, 1080 x 1920 | `scenes/playstation-rival/timeline.json` |
-| The cut in `media/` | 72.1 s: 2,163 frames at 30 fps, 720 x 1280, 25.7 MB | `ffprobe` on the file |
-| Its loudness | -14.0 LUFS integrated, true peak -1.9 dBFS | ffmpeg's `ebur128` filter on the file |
+| The scenes' timeline | 72.1 s: 4,326 frames at 60 a second, 1080 x 1920 | `scenes/playstation-rival/timeline.json` |
+| The cut in `media/` | 72.8 s: 2,184 frames at 30 fps, 720 x 1280, 25.2 MB | `ffprobe` on the file |
+| Its loudness | -14.0 LUFS integrated, true peak -1.6 dBFS | ffmpeg's `ebur128` filter on the file |
 | Voice | 170 words | `voice/words.json` |
 | Scenes | 9, in 3 folders | the `GLScenes.tsx` files |
-| Code | `scenes/`: 30 TS and TSX files, 4,896 lines. `scripts/`: 8 files, 2,525 lines. `sound/`: 6 files, 1,529 lines | line counts |
+| Code | `scenes/`: 30 TS and TSX files, 4,896 lines. `scripts/`: 9 files, 2,792 lines. `sound/`: 6 files, 1,529 lines | line counts |
 | Sound plan | 95 effect cues and a room tone, from 14 audio files besides the voice and what the code makes | `sound/playstation-rival/sound_v7.py` |
 | Pictures | 15, each with its SHA-256. CC BY 2.0 8, public domain 5, CC0 1, Unsplash License 1 | `provenance/sources.json` |
 | Voice bought | 3 takes, 4,656 characters, 2,049 credits; 1 take (683 credits) in the cut | `provenance/receipts.json` |
