@@ -14,14 +14,14 @@ How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival.
 
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/1-prototype.gif" width="180" alt="A wind-up console on a boardroom table in barred sunlight; the camera pushes past it to Ken Kutaragi holding up a torn photo"></a><br><sub><b>0:26</b> The prototype winds down</sub></td>
-<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/2-disc.gif" width="180" alt="Play meets Station; the console's lid lifts and its 650 MB disc spins up into the lens"></a><br><sub><b>0:41</b> 650 MB, straight at you</sub></td>
-<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/3-cartridges.gif" width="180" alt="A cartridge opens on top of a tall stack; cards reading Enix, Capcom, Namco and Final Fantasy walk away from it"></a><br><sub><b>0:46</b> The game makers walk</sub></td>
-<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/4-two-towers.gif" width="180" alt="The wind-up console walks toward us, with towers marked 33 and 100 million behind it, until the lights go out"></a><br><sub><b>1:06</b> 33 million against 100 million</sub></td>
+<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/1-prototype.gif" width="180" alt="A wind-up console on a boardroom table in barred sunlight; the camera pushes past it to Ken Kutaragi holding up a torn photo"></a><br><sub><b>0:27</b> The prototype winds down</sub></td>
+<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/2-disc.gif" width="180" alt="Play meets Station; the console's lid lifts and its 650 MB disc spins up into the lens"></a><br><sub><b>0:42</b> 650 MB, straight at you</sub></td>
+<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/3-cartridges.gif" width="180" alt="A cartridge opens on top of a tall stack; cards reading Enix, Capcom, Namco and Final Fantasy walk away from it"></a><br><sub><b>0:47</b> The game makers walk</sub></td>
+<td width="25%" align="center" valign="top"><a href="films/03-the-rival/README.md"><img src="films/03-the-rival/media/gifs/4-two-towers.gif" width="180" alt="The wind-up console walks toward us, with towers marked 33 and 100 million behind it, until the picture starts to tear"></a><br><sub><b>1:07</b> 33 million against 100 million</sub></td>
 </tr>
 </table>
 
-**[▶ Watch the film](films/03-the-rival/media/the-rival.mp4?raw=true)** (72 s, with sound, 26 MB download) · [How it's made](films/03-the-rival/README.md)
+**[▶ Watch the film](films/03-the-rival/media/the-rival.mp4?raw=true)** (73 s, with sound, 26 MB download) · [How it's made](films/03-the-rival/README.md)
 
 ### 02 · The drop test
 
