@@ -2,6 +2,17 @@
 
 What Nokia did when it saw the first iPhone, and what it had already built.
 
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><img src="media/gifs/1-drop-rig.gif" width="180" alt="The claw lets go of the iPhone; it falls five feet onto concrete and its glass breaks"><br><sub><b>0:00</b> The drop: five feet, onto concrete</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/2-secret-report.gif" width="180" alt="A printed report on a desk at night; the lamp picks out the highlighted lines"><br><sub><b>0:17</b> The report, read under the lamp</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/3-exploded-teardown.gif" width="180" alt="The phone lifts apart layer by layer; a tag reading EXPENSIVE TO MAKE hangs from the glass"><br><sub><b>0:25</b> The teardown, layer by layer</sub></td>
+<td width="25%" align="center" valign="top"><img src="media/gifs/4-nokia-callback.gif" width="180" alt="The same claw lets go of a Nokia 3310; it lands and the concrete floor cracks"><br><sub><b>1:07</b> The same drop, another phone</sub></td>
+</tr>
+</table>
+
+**[▶ Watch the film](media/the-drop-test.mp4?raw=true)** (with sound, 14 MB download)
+
 73.2 seconds (1080x1920 at 30 fps), timed to a 19-line narrated script.
 
 **For reading.** The code here needs `stage_core`, the private engine that renders the film, so it doesn't run on its own. The two tools in `../../tools/` do.
@@ -16,7 +27,7 @@ What Nokia did when it saw the first iPhone, and what it had already built.
 | `sound/score.py` | The score, made in code, with one licensed music stem laid over it |
 | `voice/words.json` | The voice take's words and when each is said: the film's word-locked timeline |
 | `script.md` | The script, its fact notes and sources |
-| `media/` | `the-drop-test.mp4`, the cut with its sound; `drop-shot-video.mp4`, its first 5 s without sound, which `synth_preview.py` lays new sound on; `drop-shot.json`, when the claw lets go and the phone lands in it |
+| `media/` | `the-drop-test.mp4`, the cut with its sound; `gifs/`, four clips from it; `drop-shot-video.mp4`, its first 5 s without sound, which `synth_preview.py` lays new sound on; `drop-shot.json`, when the claw lets go and the phone lands in it |
 | `provenance/` | `sources.json` (16 verified archive sources), `SOURCES.md`, `credits.txt` (the short credits for the film), `photos-credits.txt` (the full list), `Q3-licence-proof.txt`, `receipts.json` |
 
 ## Stage by stage
