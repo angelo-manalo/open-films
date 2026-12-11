@@ -11,7 +11,7 @@ How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival. T
 </tr>
 </table>
 
-**[▶ Watch the film](media/the-rival.mp4?raw=true)** (with sound, 25 MB download)
+**[▶ Watch the film](media/the-rival.mp4?raw=true)** (with sound, 26 MB download)
 
 72.8 seconds (720x1280 at 30 fps), with a synthetic narrator. It opens on a photo torn into view and tears back to it at the end, so it loops.
 
@@ -25,7 +25,7 @@ How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival. T
 | `scenes/playstation-toys/` | Three scenes at Sony's boardroom table, 23.5 to 43 s |
 | `scenes/playstation-rival/` | The last two, 43 to 72.1 s. Its `GLScenes.tsx` lists the whole film, and its `timeline.json` times it |
 | `scripts/` | Python that prepares the pictures from the photos and builds the timelines; `playstation-rival/v3.py` makes the opening and the loop |
-| `sound/` | The voice cuts, and `playstation-rival/sound_v7.py`, which builds the whole film's sound |
+| `sound/` | The voice cuts, and the film's sound: `playstation-rival/sound_v7.py` builds it, and `sound_v8.py` makes the final mix on top |
 | `voice/words.json` | The narrator's words and when each is said |
 | `script.md` | [The script](script.md), its fact notes and sources |
 | `video.json` | The film's settings for the engine: voice, score, look |
@@ -84,20 +84,24 @@ The sound uses the same lines. `sound/playstation-rival/moves.mjs` reads them ou
 
 **The score** is three pieces from ElevenLabs Music, one for each act. Four times it stops for a short pause, and its reverb rings on into the quiet.
 
+**Strings made in code** play under the score, on its own chords, and swell at "PlayStation" and "Over 100 million" ([`sound_v8.py`](sound/playstation-rival/sound_v8.py)).
+
 **Most sound effects are made in code**: 77 of the 95 effect cues. The other 18 are cut from ElevenLabs recordings. [`sound_v7.py`](sound/playstation-rival/sound_v7.py) places them all; [`eleven_v6.py`](sound/playstation-rival/eleven_v6.py) holds the prompts the recordings and the score were made from.
 
-**One room runs through the whole film.** A room tone plays unbroken from the first frame to the last, every effect goes through the same small room, and the music and effects dip by 2.5 dB under the voice. At the loop point, the sound of the tear runs from the last frame into the first.
+**One room runs through the whole film.** A room tone plays unbroken from the first frame to the last, and every effect goes through the same small room. At the loop point, the sound of the tear runs from the last frame into the first.
+
+**The score is never turned down for the voice.** The narrator is sharpened instead, and comes up further on words that would be covered. While the narrator talks, the strings give way in the middle frequencies and the effects dip between 1.5 and 3.5 kHz.
 
 ## Telemetry
 
 | What | Measured | From |
 |---|---|---|
 | The scenes' timeline | 72.1 s: 4,326 frames at 60 a second, 1080 x 1920 | `scenes/playstation-rival/timeline.json` |
-| The cut in `media/` | 72.8 s: 2,184 frames at 30 fps, 720 x 1280, 25.2 MB | `ffprobe` on the file |
-| Its loudness | -14.0 LUFS integrated, true peak -1.6 dBFS | ffmpeg's `ebur128` filter on the file |
+| The cut in `media/` | 72.8 s: 2,184 frames at 30 fps, 720 x 1280, 25.7 MB | `ffprobe` on the file |
+| Its loudness | -14.0 LUFS integrated, true peak -1.8 dBFS | ffmpeg's `ebur128` filter on the file |
 | Voice | 170 words | `voice/words.json` |
 | Scenes | 9, in 3 folders | the `GLScenes.tsx` files |
-| Code | `scenes/`: 30 TS and TSX files, 4,896 lines. `scripts/`: 9 files, 2,792 lines. `sound/`: 6 files, 1,529 lines | line counts |
+| Code | `scenes/`: 30 TS and TSX files, 4,896 lines. `scripts/`: 9 files, 2,792 lines. `sound/`: 7 files, 1,820 lines | line counts |
 | Sound plan | 95 effect cues and a room tone, from 14 audio files besides the voice and what the code makes | `sound/playstation-rival/sound_v7.py` |
 | Pictures | 15, each with its SHA-256. CC BY 2.0 8, public domain 5, CC0 1, Unsplash License 1 | `provenance/sources.json` |
 | Voice bought | 3 takes, 4,656 characters, 2,049 credits; 1 take (683 credits) in the cut | `provenance/receipts.json` |

@@ -21,7 +21,7 @@ How Nintendo dumped Sony in 1991, and by doing it built its own biggest rival.
 </tr>
 </table>
 
-**[▶ Watch the film](films/03-the-rival/media/the-rival.mp4?raw=true)** (73 s, with sound, 25 MB download) · [How it's made](films/03-the-rival/README.md)
+**[▶ Watch the film](films/03-the-rival/media/the-rival.mp4?raw=true)** (73 s, with sound, 26 MB download) · [How it's made](films/03-the-rival/README.md)
 
 ### 02 · The drop test
 
